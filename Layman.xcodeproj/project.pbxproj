@@ -43,6 +43,7 @@
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
 				Info.plist,
+				Services/Config.swift,
 			);
 			target = 844488A32F7CDD4900617C9B /* Layman */;
 		};

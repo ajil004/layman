@@ -3,7 +3,7 @@
 <plist version="1.0">
 <dict>
 	<key>GROQ_API_KEY</key>
-	<string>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</string>
+	<string></string>
 	<key>NSAppTransportSecurity</key>
 	<dict>
 		<key>NSAllowsArbitraryLoads</key>
