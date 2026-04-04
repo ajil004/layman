@@ -2,8 +2,14 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
+	<key>NEWSDATA_API_KEY</key>
+	<string>pub_fca7d2fdc676482db056c73c82bc7d0b</string>
+	<key>SUPABASE_ANON_KEY</key>
+	<string>eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im93d2RocG1ya2RldXdseXJkYm5yIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzUwMTYwMzUsImV4cCI6MjA5MDU5MjAzNX0.6_8BYVpXVZ6pW2ngdNyG31hk0ZpreAHf-5wJqrOj7pM</string>
+	<key>SUPABASE_URL</key>
+	<string>https://owwdhpmrkdeuwlyrdbnr.supabase.co</string>
 	<key>GROQ_API_KEY</key>
-	<string></string>
+	<string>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</string>
 	<key>NSAppTransportSecurity</key>
 	<dict>
 		<key>NSAllowsArbitraryLoads</key>
